@@ -1,0 +1,53 @@
+{
+  "name": "string-db-protein-interactions-mcp",
+  "version": "1.0.1",
+  "description": "Zero-key STRING-db MCP server for protein-protein interaction networks, high-confidence partners, identifier resolution, functional enrichment, and annotations.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/string-db-protein-interactions-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/string-db-protein-interactions-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/string-db-protein-interactions-mcp/",
+  "bin": {
+    "string-db-protein-interactions-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "string-db",
+    "protein-interactions",
+    "ppi",
+    "functional-enrichment",
+    "systems-biology",
+    "bioinformatics",
+    "cloudflare-workers"
+  ]
+}

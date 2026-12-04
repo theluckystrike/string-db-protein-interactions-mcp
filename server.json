@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/string-db-protein-interactions-mcp",
+  "title": "STRING-db Protein Interactions MCP",
+  "description": "Zero-key STRING-db protein-protein interaction networks, interaction partners, functional enrichment, and protein annotations.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/string-db-protein-interactions-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/string-db-protein-interactions-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://string-db-protein-interactions-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
